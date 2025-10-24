@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alvarez Bruno</title>
+    <link rel="stylesheet" href="estilo.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="hero">
+      <nav class="nav container" id="nav">
+        <h2 class="nav__logo"><span>B</span>runin<span>D</span>ev</h2>
+
+        <ul class="nav__links">
+          <li class="nav__item">
+            <a href="#" class="nav__link">Inicio</a>
+          </li>
+          <li class="nav__item">
+            <a href="#about" class="nav__link">Sobre mi</a>
+          </li>
+          <li class="nav__item">
+            <a href="#habilidades" class="nav__link">Habilidades</a>
+          </li>
+          <li class="nav__item">
+            <a href="#proyectos" class="nav__link">Proyectos</a>
+          </li>
+          <li class="nav__item">
+            <a href="#contacto" class="nav__link">Contacto</a>
+          </li>
+        </ul>
+
+        <a href="#nav" class="nav__hamburguer">
+          <img src="./assets/menu.png" class="nav__icon" />
+        </a>
+
+        <a href="#" class="nav__close">
+          <img src="./assets/close.png" class="nav__icon" />
+        </a>
+      </nav>
+
+      <section class="hero-content">
+        <article class="hero-profile">
+          <div class="hero-profile-text">
+          <h2><span>B</span>runo Alvare<span>z</span></h2>
+          <p>Desarrollador Web Fullstack</p>
+          <div class="hero-profile-text-btn">
+            <a href="#contacto">Contactame</a>
+            <a class="descargar-cv" href="./assets/AlvarezBrunoCV.pdf" target="_blank"
+              >Descargar CV</a
+            >
+          </div>
+        </div>
+
+        <div class="hero-profile-img">
+          <span>
+            <div>
+              <img src="./assets/brunoalvarez.png" alt="Imagen de Bruno Alvarez" />
+            </div>
+          </span>
+        </div>
+        </article>
+        
+      </section>
+    </header>
+    <main>
+      <section class="about" id="about">
+        <video src="assets/portfolio.mp4" controls class="img-container"></video>
+        <div class="text-container">
+          <h4>Sobre mí</h4>
+          <p class="short-desc">
+            Me llamo Bruno Alvarez
+          </p>
+          <p class="desc">
+            Soy Desarrollador web full-stack y técnico en programación, vivo en Argentina, Buenos Aires. 
+            Me apasiona crear soluciones innovadoras y superar mis propios limites.
+          </p>
+          <a href="#contacto">
+            Contactar
+          </a>
+        </div>
+      </section>
+
+      <section class="habilidades" id="habilidades">
+        <h4>Habilidades</h4>
+        <div class="habilidades__carta">
+          <img src="./assets/html-5.png" alt="habilidad" />
+          <p>HTML</p>
+        </div>
+        <div class="habilidades__carta">
+          <img src="./assets/css-3.png" alt="habilidad" />
+          <p>CSS</p>
+        </div>
+        <div class="habilidades__carta">
+          <img src="./assets/js.png" alt="habilidad" />
+          <p>JavaScript</p>
+        </div>
+        <div class="habilidades__carta">
+          <img src="./assets/php.png" alt="habilidad" />
+          <p>PHP</p>
+        </div>
+        <div class="habilidades__carta">
+          <img src="./assets/mysql.png" alt="habilidad" />
+          <p>MySQL</p>
+        </div>
+        <div class="habilidades__carta">
+          <img src="./assets/git.png" alt="habilidad" />
+          <p>GIT</p>
+        </div>
+        <div class="habilidades__carta">
+          <img src="./assets/github.png" alt="habilidad" />
+          <p>Github</p>
+        </div>
+        <div class="habilidades__carta">
+          <img src="./assets/logo-figma.png" alt="habilidad" />
+          <p>Figma</p>
+        </div>
+        <div class="habilidades__carta">
+          <img src="./assets/photoshop.png" alt="habilidad" />
+          <p>Photoshop</p>
+        </div>
+      </section>
+
+      <section id="proyectos" class="proyectos">
+        <h3>Proyectos</h3>
+        <div class="proyectos-container">
+          <div class="proyecto pr-1">
+            <div class="proyecto-texto">
+              <h4>VitalityZone</h4>
+              <p>
+                Página responsive de un gimnasio con una interfaz dinamica y atractiva
+              </p>
+              <div class="botones">
+                <a href="https://vitalityzone.netlify.app/">Visitar</a>
+                <a href="https://github.com/BruninAlv61/vitality-zone">Ver código</a>
+              </div>
+            </div>
+          </div>
+          <div class="proyecto pr-2">
+            <div class="proyecto-texto">
+              <h4>LearnToCode</h4>
+              <p>
+                Landing Page responsive que simula una empresa que promociona al youtuber Lucas Dalto
+              </p>
+              <div class="botones">
+                <a href="https://learntocod3.netlify.app/">Visitar</a>
+                <a href="https://github.com/BruninAlv61/LearnToCode">Ver código</a>
+              </div>
+            </div>
+          </div>
+          <div class="proyecto pr-3">
+            <div class="proyecto-texto">
+              <h4>Prestamos de dispositivos</h4>
+              <p>
+                Aplicación web destinada a facilitar los prestamos de dispositivos en la escuela
+              </p>
+              <div class="botones">
+                <a href="https://prestamo-final.vercel.app/index.html">Visitar</a>
+                <a href="https://github.com/Sobreconsumo/PrestamoNotebooks">Ver código</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div id="contacto" class="contacto">
+        <h4>Perfiles:</h4>
+        <div>
+          <a href="https://www.linkedin.com/in/bruno-alvarez-b4a588258/">
+            <img src="./assets/linkedin.png" alt="" />
+          </a>
+          <a href="https://github.com/BruninAlv61">
+            <img src="./assets/github.png" alt="" />
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Links</h4>
+        <ul>
+          <a href="#">Inicio</a>
+          <a href="#about">Sobre mí</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+        </ul>
+      </div>
+      <form action="https://formspree.io/f/mqkrvaqd" method="POST">
+        <h4>Contactame</h4>
+        <input
+          type="email"
+          name="email"
+          placeholder="tucorreo@email.com"
+          required
+        />
+        <textarea
+          name="comments"
+          placeholder="Introduzca su mensaje"
+        ></textarea>
+        <input type="submit" value="Enviar" />
+      </form>
+      <hr />
+      <div class="copy">
+        <p>Hecho por bruninDev</p>
+      </div>
+    </footer>
+  </body>
+</html>
